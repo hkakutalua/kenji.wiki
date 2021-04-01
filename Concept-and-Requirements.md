@@ -64,3 +64,8 @@ Kenji is an application that help users maximize their learning effectiveness by
 - Show Card's Back
 - Rate How Much You Remembered Card
 - Finish Review
+
+## Import/Export Data
+
+- Export as a SQLite Database
+- Import to Overwrite
