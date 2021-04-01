@@ -29,7 +29,7 @@ Kenji is an application that help users maximize their learning effectiveness by
         - Resume/Start [Pomodoro Session](#subject-pomodoro-session)
         - Create/Edit Subject
         - Mark/Unmark as Done
-    - [Flash Cards](#h_1326793062261616877782200)
+    - [Flash Cards](#flash-cards)
     - Side Notes
         - Add/Edit Side Note
             - Title, Text, Learning Subjects
@@ -55,7 +55,7 @@ Kenji is an application that help users maximize their learning effectiveness by
     - Attach Images (Compress Them)
 - List Flash Cards
     - Filter by Learning Topic & Subjects
-    - [Start Review](#h_7342508133621616879047895)
+    - [Start Review](#flash-card-review)
 - Flash Card Details
     - Front Back
 
