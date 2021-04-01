@@ -26,7 +26,7 @@ Kenji is an application that help users maximize their learning effectiveness by
     - Week's Consecutive Days Streak
     - Total Days Worked on Course
     - Learning Subjects (show as in Trello cards)
-        - Resume/Start [Pomodoro Session](#h_7416176672951616878683670)
+        - Resume/Start [Pomodoro Session](#subject-pomodoro-session)
         - Create/Edit Subject
         - Mark/Unmark as Done
     - [Flash Cards](#h_1326793062261616877782200)
@@ -39,7 +39,7 @@ Kenji is an application that help users maximize their learning effectiveness by
     - Archive Learning Topic
         - Delete
 
-## Learning Subject's Pomodoro Session
+## Subject Pomodoro Session
 
 - Start Session (25min)
 - Pause Session
