@@ -52,10 +52,9 @@ Kenji is an application that help users maximize their learning effectiveness by
 - Create/Edit Flash Card
     - Front, Back
     - Learning Topic, Learning Subjects
-    - Attach Images (Compress Them)
 - List Flash Cards
-    - Filter by Learning Topic & Subjects
-    - [Start Review](#flash-card-review)
+    - ~~Filter by Learning Topic & Subjects~~
+    - ~~[Start Review](#flash-card-review)~~
 - Flash Card Details
     - Front Back
 
@@ -63,7 +62,6 @@ Kenji is an application that help users maximize their learning effectiveness by
 
 - Show Card's Back
 - Rate How Much You Remembered Card
-- Finish Review
 
 ## Import/Export Data
 
